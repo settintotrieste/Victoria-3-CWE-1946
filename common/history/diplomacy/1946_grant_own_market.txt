@@ -1,0 +1,19 @@
+﻿DIPLOMACY = {
+	
+	#United Kingdom
+	c:GBR = {
+		create_diplomatic_pact = {
+			country = c:WGR
+			type = grant_own_market
+		}		
+	}
+	
+	#USA
+	c:USA = {
+		create_diplomatic_pact = {
+			country = c:SGR
+			type = grant_own_market
+		}		
+	}
+	
+}
