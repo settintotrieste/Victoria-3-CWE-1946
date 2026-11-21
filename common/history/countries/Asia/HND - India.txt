@@ -27,6 +27,14 @@ COUNTRIES = {
 		
 		activate_law = law_type:law_pro_pop_growth_policy
 		
+		#Princely States
+		active_law:lawgroup_governance_principles ?= {
+			add_amendment = {
+				type = amendment_elective_monarchy
+				sponsor = PREV.ig:ig_landowners
+			}
+		}
+		
 		#International Memberships
 		add_modifier = { name = unga_member }
 		add_modifier = { name = commonwealth_member }
