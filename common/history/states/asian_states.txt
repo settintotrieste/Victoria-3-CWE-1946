@@ -114,7 +114,9 @@ STATES = {
 			owned_provinces = { x1DDD4D  x3C3D7F x454FE3 x4AAAC0 x5E7221 x6EA076  x7CA0E0 x8BB146 xB8655C xC13040 xDB0F57 x6F000D x1910AD x34A39B }
 		}
 		
-		add_claim = c:HND add_homeland = cu:pakistani
+		add_claim = c:PAK add_homeland = cu:pakistani
+		add_homeland = cu:baluchi
+		add_homeland = cu:pashtun
 	}
 	s:STATE_CENTRAL_HIGHLANDS = {
 		create_state = {
@@ -169,7 +171,7 @@ STATES = {
 			owned_provinces = { xE9EA78 x20B0A0 x76933F xC0234F x54228F xAAE0FA x54D767 x7436D6 x783680 xEC3398 x69B8C7 x076502 xB843AB x9DA767 xE19C79 xA96256 xAFD189 xB943AF x4C120A x8C9774 xB8051E xF8FE8B x15A4E6 }
 		}
 		
-		add_claim = c:HND add_homeland = cu:pakistani add_homeland = cu:pashtun
+		add_claim = c:PAK add_homeland = cu:pakistani add_homeland = cu:pashtun
 	}
 	s:STATE_ORISSA = {
 		create_state = {
@@ -185,7 +187,7 @@ STATES = {
 			owned_provinces = { x56F6E9 x6E9D54 x5AF594 x1A04E6 x705060 x8C4F5A x11152D x16F3F6 x3FFB31 xF90BDE x23DFA9 x02BBA0 x268E58 x808515 xDD447A x1507B8 xD7517F x8FC69D x60B021 x73A9E3 xDB079F xF5592F xB2850D x315160 xAE1ED1 xFBDCF5 xE4B4A2 x59EE31 xCC14D7 x882A58 xC7D26A x105356 }
 		}
 		
-		add_claim = c:HND add_homeland = cu:pakistani add_homeland = cu:sindi
+		add_claim = c:PAK add_homeland = cu:pakistani add_homeland = cu:sindi
 	}
 	s:STATE_RAJPUTANA = {
 		create_state = {
@@ -221,7 +223,7 @@ STATES = {
 			owned_provinces = { x9CEEC1 xF58253 x713583 xE3CCA0 xA6DAD0 x3631C3 x80F0E0 x50D414 xE03121 xD921CB x91DEAB xAA60D3 xE2230E x918140 x9B38C0 xCD3942 x67DD93 xCD3E9A xB94359 xE0C4D2 x4E722C x0EC528 x9AB208 xA0B0A0 xCA5BC1 x97232F x051899 xDB08EC x1D3609 x7074E3 xD458B6 x61F7C9 x767A66 x36E637 x12D43A xA1CA4A xF8614B x6C44CE x8F5440 x402C84 x94A5A8 xCEAF5E x022D2B xD597DC x30122F xCF602F x706940 x2DBD82 x19E5C0 xEFC3B4 xCA516D xB4E322 }
 		}
 		
-		add_claim = c:HND add_homeland = cu:pakistani
+		add_claim = c:PAK add_homeland = cu:pakistani
 		#add_claim = c:HND add_homeland = cu:indian 
 		add_claim = c:PAN add_homeland = cu:panjabi
 	}
@@ -289,7 +291,7 @@ STATES = {
 		
 		add_claim = c:KAS add_homeland = cu:kashmiri
 		add_claim = c:HND #add_homeland = cu:indian
-		add_claim = c:HND #add_homeland = cu:pakistani
+		add_claim = c:PAK #add_homeland = cu:pakistani
 		add_claim = c:TIB add_homeland = cu:tibetan
 	}
 	s:STATE_HYDERABAD = {
@@ -299,7 +301,10 @@ STATES = {
 		}
 		
 		add_claim = c:HND add_homeland = cu:indian
-		add_claim = c:HYD add_homeland = cu:telegu
+		add_homeland = cu:telegu
+	    add_homeland = cu:deccani
+	    add_homeland = cu:marathi
+	    add_homeland = cu:kannada
 	}
 	s:STATE_GUJARAT = {
 		create_state = {
@@ -343,7 +348,10 @@ STATES = {
 			owned_provinces = { x51F0A0 }
 		}
 		
-		add_claim = c:HND add_homeland = cu:indian add_homeland = cu:marathi add_homeland = cu:kannada
+		add_claim = c:HND add_homeland = cu:indian 
+		add_homeland = cu:marathi
+		add_homeland = cu:kannada
+	    add_homeland = cu:deccani
 	}
 	s:STATE_BIHAR = {
 		create_state = {
@@ -413,7 +421,7 @@ STATES = {
 			owned_provinces = { xB7B2BD }
 		}
 		
-		add_claim = c:HND add_homeland = cu:pakistani add_homeland = cu:baluchi add_homeland = cu:pashtun
+		add_claim = c:PAK add_homeland = cu:pakistani add_homeland = cu:baluchi add_homeland = cu:pashtun
 	}
 	s:STATE_DELHI = {
 		create_state = {

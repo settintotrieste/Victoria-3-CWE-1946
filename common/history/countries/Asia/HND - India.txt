@@ -30,7 +30,7 @@ COUNTRIES = {
 		#Princely States
 		active_law:lawgroup_governance_principles ?= {
 			add_amendment = {
-				type = amendment_elective_monarchy
+				type = amendment_subsidiary_monarchy
 				sponsor = PREV.ig:ig_landowners
 			}
 		}
