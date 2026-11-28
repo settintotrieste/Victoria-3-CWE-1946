@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_BIHAR = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = bihari
@@ -26,7 +26,7 @@
 		}
 	}
 	s:STATE_EAST_BENGAL = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = bengali
@@ -74,7 +74,7 @@
 		}
 	}
 	s:STATE_ASSAM = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = assamese
@@ -155,7 +155,7 @@
 		}
 	}
 	s:STATE_DELHI = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = hindustani
@@ -193,7 +193,7 @@
 		}
 	}
 	s:STATE_AGRA = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = armenian
@@ -316,7 +316,7 @@
 		}
 	}
 	s:STATE_AWADH = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = avadhi
@@ -388,7 +388,7 @@
 		}
 	}
 	s:STATE_GUJARAT = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = armenian
@@ -447,7 +447,7 @@
 		}
 	}
 	s:STATE_CENTRAL_PROVINCES = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = bageli
@@ -501,7 +501,7 @@
 		}
 	}
 	s:STATE_BUNDELKHAND = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = avadhi
@@ -535,7 +535,7 @@
 		}
 	}
 	s:STATE_MALWA = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = bundeli
@@ -559,7 +559,7 @@
 		}
 	}
 	s:STATE_KASHMIR = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = kashmiri
@@ -763,7 +763,7 @@
 		}
 	}
 	s:STATE_PUNJAB = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = baluchi
@@ -869,7 +869,7 @@
 		}
 	}
 	s:STATE_HILL_PUNJAB = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = hindustani
@@ -924,7 +924,7 @@
 		}
 	}
 	s:STATE_WEST_BENGAL = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = armenian
@@ -994,7 +994,7 @@
 		}
 	}
 	s:STATE_SINDH = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = lacustrine_bantu
@@ -1030,7 +1030,7 @@
 				size = 2972176
 			}
 		}
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = lacustrine_bantu
@@ -1068,7 +1068,7 @@
 		}
 	}
 	s:STATE_RAJPUTANA = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = british
@@ -1349,7 +1349,7 @@
 		}
 	}
 	s:STATE_ORISSA = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = chhattisgarhi
@@ -1363,7 +1363,7 @@
 		}
 	}
 	s:STATE_CIRCARS = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = british
@@ -1503,7 +1503,7 @@
 		}
 	}
 	s:STATE_KURNOOL = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = deccani
@@ -1575,7 +1575,7 @@
 		}
 	}
 	s:STATE_MYSORE = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = deccani
@@ -1645,7 +1645,7 @@
 		}
 	}
 	s:STATE_TRAVANCORE = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = malayalam
@@ -1695,7 +1695,7 @@
 		}
 	}
 	s:STATE_MADRAS = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = british
@@ -1808,7 +1808,7 @@
 		}
 	}
 	s:STATE_HYDERABAD = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = deccani
@@ -1880,7 +1880,7 @@
 		}
 	}
 	s:STATE_BOMBAY = {
-		region_state:HND = {
+		region_state:BIC = {
 
 			create_pop = {
 				culture = british

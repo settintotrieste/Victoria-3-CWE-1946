@@ -1,7 +1,7 @@
 CHARACTERS = {
 
-	### North America ###
-	c:HND = {
+	### Asia ###
+	c:BIC = {
 		create_character = {
 			first_name = "Mohandas_Karamchand_Gandhi_first_name"
 			last_name = "Mohandas_Karamchand_Gandhi_last_name"

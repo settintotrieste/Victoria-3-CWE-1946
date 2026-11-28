@@ -331,7 +331,7 @@ CHARACTERS = {
 			set_character_as_head_of_government = yes
 		}
 	}
-	c:HND = {
+	c:BIC = {
 		create_character = {
 			first_name = "Archibald_Wavell_first_name"
 			last_name = "Archibald_Wavell_last_name"

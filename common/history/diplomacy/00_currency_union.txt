@@ -76,7 +76,7 @@ DIPLOMACY = {
 	
 	c:GBR = {
 		create_diplomatic_pact = {
-			country = c:HND
+			country = c:BIC
 			type = currency_union
 		}
 		create_diplomatic_pact = {

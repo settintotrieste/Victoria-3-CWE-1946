@@ -33,7 +33,7 @@ DIPLOMACY = {
 	
 	c:GBR = {
 		create_diplomatic_pact = {
-			country = c:HND
+			country = c:BIC
 			type = legal_union
 		}
 		create_diplomatic_pact = {

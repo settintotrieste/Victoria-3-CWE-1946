@@ -259,7 +259,7 @@
 		}
 	
 		create_diplomatic_pact = {
-			country = c:HND
+			country = c:BIC
 			type = semi_autonomous_colony
 		}
 		create_diplomatic_pact = {
