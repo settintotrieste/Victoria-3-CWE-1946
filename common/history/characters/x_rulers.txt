@@ -229,6 +229,7 @@ CHARACTERS = {
 		random_scope_character = {
 			limit = { has_variable = syngman_rhee }
 			set_character_as_head_of_government = yes
+			add_character_role = favorite
 		}
 	}
 	c:NKO = {
@@ -251,6 +252,7 @@ CHARACTERS = {
 		random_scope_character = {
 			limit = { has_variable = Kim_Il_Sung }
 			set_character_as_head_of_government = yes
+			add_character_role = favorite
 		}
 	}
 	c:SWK = {
