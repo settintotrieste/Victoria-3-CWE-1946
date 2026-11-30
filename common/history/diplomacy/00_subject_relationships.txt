@@ -439,7 +439,7 @@
 	}
 	
 	#India
-	c:GBR = {
+	c:BIC = {
 		create_diplomatic_pact = {
 			country = c:NEP
 			type = satellite
@@ -452,10 +452,6 @@
 			country = c:SIK
 			type = puppet
 		}	
-		create_diplomatic_pact = {
-			country = c:AFG
-			type = protectorate
-		}
 	}
 	
 	#Yugoslavia
