@@ -315,6 +315,24 @@
 		}
 		
 	}
+	c:MLY = {
+		create_diplomatic_pact = {
+			country = c:JOH
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:TGG
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:KEL
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:KED
+			type = puppet
+		}
+	}
 	
 	#France
 	c:FRA = {

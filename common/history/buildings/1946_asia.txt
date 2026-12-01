@@ -30,6 +30,30 @@ BUILDINGS = {
 		}
 	}
 	
+	c:JOH = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_1 = yes
+		}
+	}
+	
+	c:TGG = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_1 = yes
+		}
+	}
+	
+	c:KEL = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_1 = yes
+		}
+	}
+	
+	c:KED = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_1 = yes
+		}
+	}
+	
 	c:SWK = {
 		every_scope_state = { limit = { state_has_sufficient_population = yes }
 			effect_starting_buildings_1 = yes

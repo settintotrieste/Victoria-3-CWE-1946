@@ -3,34 +3,80 @@
 		region_state:MLY = {
 			create_pop = {
 				culture = malay
-				size = 2550000
+				size = 808370
 			}
 			create_pop = {
 				culture = han
-				size = 1950000
+				size = 1037757
 			}
 			create_pop = {
 				culture = indian
-				size = 550000
+				size = 344655
+			}
+		}
+		region_state:JOH = {
+			create_pop = {
+				culture = malay
+				size = 325201
+			}
+			create_pop = {
+				culture = han
+				size = 356505
+			}
+			create_pop = {
+				culture = indian
+				size = 55338
+			}
+			create_pop = {
+				culture = british
+				size = 4747
+			}
+		}
+		region_state:TGG = {
+			create_pop = {
+				culture = malay
+				size = 208329
+			}
+			create_pop = {
+				culture = han
+				size = 15900
+			}
+			create_pop = {
+				culture = indian
+				size = 1767
+			}
+		}
+		region_state:KEL = {
+			create_pop = {
+				culture = malay
+				size = 420277
+			}
+			create_pop = {
+				culture = han
+				size = 23331
+			}
+			create_pop = {
+				culture = indian
+				size = 5022
 			}
 		}
 		region_state:GBR = {
 			create_pop = {
-				culture = singaporean
+				culture = han
 				religion = mahayana
-				size = 3519721
+				size = 1074330
 			}
 			create_pop = {
 				culture = malay
-				size = 816265
+				size = 372751
 			}
 			create_pop = {
 				culture = indian
-				size = 300000
+				size = 146036
 			}
 			create_pop = {
 				culture = british
-				size = 60924
+				size = 34777
 			}
 		}
 	}

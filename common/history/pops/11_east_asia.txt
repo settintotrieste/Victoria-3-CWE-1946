@@ -912,10 +912,10 @@
 				size = 1584702
 			}
 		}
-		region_state:MLY = {
+		region_state:KED = {
 			create_pop = {
 				culture = malay
-				size = 900000
+				size = 625071
 			}
 		}
 	}
