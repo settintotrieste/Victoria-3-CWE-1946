@@ -318,19 +318,19 @@
 	c:MLY = {
 		create_diplomatic_pact = {
 			country = c:JOH
-			type = puppet
+			type = special_administrative_region
 		}
 		create_diplomatic_pact = {
 			country = c:TGG
-			type = puppet
+			type = special_administrative_region
 		}
 		create_diplomatic_pact = {
 			country = c:KEL
-			type = puppet
+			type = special_administrative_region
 		}
 		create_diplomatic_pact = {
 			country = c:KED
-			type = puppet
+			type = special_administrative_region
 		}
 	}
 	
