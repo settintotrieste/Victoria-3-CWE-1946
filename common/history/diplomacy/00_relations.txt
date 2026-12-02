@@ -99,7 +99,7 @@
 		set_relations = { country = c:SKO value = 100 }
 		set_relations = { country = c:SVM value = 100 }
 		set_relations = { country = c:JAP value = 100 }
-		set_relations = { country = c:ROC value = 100 }
+		set_relations = { country = c:ROC value = 25 }
 		set_relations = { country = c:HND value = 100 }
 		set_relations = { country = c:PAK value = 100 }
 		
@@ -174,7 +174,7 @@
 		set_relations = { country = c:SKO value = 100 }
 		set_relations = { country = c:SVM value = 100 }
 		set_relations = { country = c:JAP value = 100 }
-		set_relations = { country = c:ROC value = 100 }
+		set_relations = { country = c:ROC value = 25 }
 		
 		set_relations = { country = c:THI value = 50 }
 		set_relations = { country = c:IDO value = 50 }
