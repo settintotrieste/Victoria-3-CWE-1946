@@ -119,6 +119,8 @@ BUILDINGS = {
 			effect_starting_buildings_PRC_HND_1 = yes
 		}
 		every_subject_or_below = {
+			limit = { is_subject_type = subject_type_special_administrative_region }
+			effect_starting_technology_tier_1_tech = yes
 			every_scope_state = { 
 				limit = { state_has_sufficient_population = yes }
 				effect_starting_buildings_PRC_HND_1 = yes
