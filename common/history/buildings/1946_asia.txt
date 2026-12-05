@@ -114,12 +114,18 @@ BUILDINGS = {
 	}
 	
 	c:BIC = {
-		every_scope_state = { limit = { state_has_sufficient_population = yes }
+		every_scope_state = { 
+			limit = { state_has_sufficient_population = yes }
 			effect_starting_buildings_PRC_HND_1 = yes
-			#effect_starting_buildings_2 = yes
+		}
+		every_subject_or_below = {
+			every_scope_state = { 
+				limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
 		}
 		s:STATE_RAJPUTANA = {
-			region_state:HND = {
+			region_state:RAJ = {
 				create_building = {
 					building = "building_taj_mahal"
 					level = 1
@@ -128,7 +134,7 @@ BUILDINGS = {
 			}
 		}
 		s:STATE_BOMBAY = {
-			region_state:HND = {
+			region_state:MHR = {
 				create_building = {
 					building = "building_victoria_terminus"
 					level = 1
@@ -138,14 +144,14 @@ BUILDINGS = {
 		}
 		
 		s:STATE_BOMBAY = {
-			region_state:HND = {
+			region_state:MHR = {
 				create_building = {
 					building = "building_rice_farm"
 					reserves = 1
 					add_ownership = {
 						company = {
 							type = company_ralli_brothers
-							country = c:HND
+							country = c:BIC
 							levels = 5
 						}
 					}
@@ -153,14 +159,14 @@ BUILDINGS = {
 			}
 		}
 		s:STATE_ASSAM = {
-			region_state:HND = {
+			region_state:ASM = {
 				create_building = {
 					building = "building_tea_plantation"
 					reserves = 1
 					add_ownership = {
 						company = {
 							type = company_assam_company
-							country = c:HND
+							country = c:BIC
 							levels = 5
 						}
 					}
@@ -168,14 +174,14 @@ BUILDINGS = {
 			}
 		}
 		s:STATE_WEST_BENGAL = {
-			region_state:HND = {
+			region_state:BIC = {
 				create_building = {
 					building = "building_coal_mine"
 					reserves = 1
 					add_ownership = {
 						company = {
 							type = company_bengal_coal_company
-							country = c:HND
+							country = c:BIC
 							levels = 5
 						}
 					}

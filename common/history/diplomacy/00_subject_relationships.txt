@@ -471,6 +471,7 @@
 			type = puppet
 		}
 		
+		#Princely States
 		create_diplomatic_pact = {
 			country = c:RAJ
 			type = special_administrative_region
@@ -517,6 +518,38 @@
 		}
 		create_diplomatic_pact = {
 			country = c:BUN
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:NAG
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:PAN
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:SIN
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:JEY
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:KNO
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:CRC
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:MHR
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:ASM
 			type = special_administrative_region
 		}
 	}

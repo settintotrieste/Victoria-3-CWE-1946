@@ -1095,7 +1095,7 @@
 		}
 	}
 	s:STATE_EASTERN_HIMALAYAS = {
-		region_state:BIC = {
+		region_state:ASM = {
 			create_pop = {
 				culture = tibetan
 				size = 87378

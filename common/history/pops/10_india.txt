@@ -74,7 +74,7 @@
 		}
 	}
 	s:STATE_ASSAM = {
-		region_state:BIC = {
+		region_state:ASM = {
 
 			create_pop = {
 				culture = assamese
@@ -448,7 +448,7 @@
 		}
 	}
 	s:STATE_CENTRAL_PROVINCES = {
-		region_state:BIC = {
+		region_state:NAG = {
 
 			create_pop = {
 				culture = bageli
@@ -764,7 +764,7 @@
 		}
 	}
 	s:STATE_PUNJAB = {
-		region_state:BIC = {
+		region_state:PAN = {
 
 			create_pop = {
 				culture = baluchi
@@ -995,7 +995,7 @@
 		}
 	}
 	s:STATE_SINDH = {
-		region_state:BIC = {
+		region_state:SIN = {
 
 			create_pop = {
 				culture = lacustrine_bantu
@@ -1364,7 +1364,7 @@
 		}
 	}
 	s:STATE_CIRCARS = {
-		region_state:BIC = {
+		region_state:JEY = {
 
 			create_pop = {
 				culture = british
@@ -1504,7 +1504,7 @@
 		}
 	}
 	s:STATE_KURNOOL = {
-		region_state:BIC = {
+		region_state:KNO = {
 
 			create_pop = {
 				culture = deccani
@@ -1696,7 +1696,7 @@
 		}
 	}
 	s:STATE_MADRAS = {
-		region_state:BIC = {
+		region_state:CRC = {
 
 			create_pop = {
 				culture = british
@@ -1881,7 +1881,7 @@
 		}
 	}
 	s:STATE_BOMBAY = {
-		region_state:BIC = {
+		region_state:MHR = {
 
 			create_pop = {
 				culture = british
