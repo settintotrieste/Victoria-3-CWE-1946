@@ -942,9 +942,25 @@ CHARACTERS = {
 	}
 	c:MHR = {
 		create_character = {
+			first_name = "tara_bai_first_name"
+			last_name = "tara_bai_last_name"
+			ruler = yes historical = yes female = yes
+			birth_date = 1904.1.1
+			interest_group = ig_landowners
+			ideology = ideology_autocratic
+			culture = cu:marathi
+			religion = rel:hindu
+			traits = {
+				ambitious
+				reserved
+				diplomatic
+			}
+			on_created = { set_character_as_regent = yes }
+		}
+		create_character = {
 			first_name = "shivaji_vii_bhonsle_first_name"
 			last_name = "shivaji_vii_bhonsle_last_name"
-			ruler = yes historical = yes
+			heir = yes historical = yes
 			birth_date = 1941.11.22
 			interest_group = ig_landowners
 			ideology = ideology_autocratic
