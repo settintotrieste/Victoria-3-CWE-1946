@@ -388,7 +388,7 @@
 		}
 	}
 	s:STATE_GUJARAT = {
-		region_state:BIC = {
+		region_state:BER = {
 
 			create_pop = {
 				culture = armenian
@@ -502,7 +502,7 @@
 		}
 	}
 	s:STATE_BUNDELKHAND = {
-		region_state:BIC = {
+		region_state:BUN = {
 
 			create_pop = {
 				culture = avadhi
@@ -536,7 +536,7 @@
 		}
 	}
 	s:STATE_MALWA = {
-		region_state:BIC = {
+		region_state:GWA = {
 
 			create_pop = {
 				culture = bundeli
@@ -560,7 +560,7 @@
 		}
 	}
 	s:STATE_KASHMIR = {
-		region_state:BIC = {
+		region_state:KAS = {
 
 			create_pop = {
 				culture = kashmiri
@@ -870,7 +870,7 @@
 		}
 	}
 	s:STATE_HILL_PUNJAB = {
-		region_state:BIC = {
+		region_state:PTA = {
 
 			create_pop = {
 				culture = hindustani
@@ -1069,7 +1069,7 @@
 		}
 	}
 	s:STATE_RAJPUTANA = {
-		region_state:BIC = {
+		region_state:RAJ = {
 
 			create_pop = {
 				culture = british
@@ -1350,7 +1350,7 @@
 		}
 	}
 	s:STATE_ORISSA = {
-		region_state:BIC = {
+		region_state:ORI = {
 
 			create_pop = {
 				culture = chhattisgarhi
@@ -1576,7 +1576,7 @@
 		}
 	}
 	s:STATE_MYSORE = {
-		region_state:BIC = {
+		region_state:MYS = {
 
 			create_pop = {
 				culture = deccani
@@ -1646,7 +1646,7 @@
 		}
 	}
 	s:STATE_TRAVANCORE = {
-		region_state:BIC = {
+		region_state:TRA = {
 
 			create_pop = {
 				culture = malayalam
@@ -1809,7 +1809,7 @@
 		}
 	}
 	s:STATE_HYDERABAD = {
-		region_state:BIC = {
+		region_state:HYD = {
 
 			create_pop = {
 				culture = deccani

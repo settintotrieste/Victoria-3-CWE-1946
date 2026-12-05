@@ -469,7 +469,56 @@
 		create_diplomatic_pact = {
 			country = c:SIK
 			type = puppet
-		}	
+		}
+		
+		create_diplomatic_pact = {
+			country = c:RAJ
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:MYS
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:TRA
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:HYD
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:KAS
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:BER
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:GWA
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:PTA
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:ORI
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:BLH
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:KAB
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:BUN
+			type = special_administrative_region
+		}
 	}
 	
 	#Yugoslavia
