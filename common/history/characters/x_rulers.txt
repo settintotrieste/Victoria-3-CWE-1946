@@ -953,9 +953,13 @@ CHARACTERS = {
 			traits = {
 				ambitious
 				reserved
-				diplomatic
+				tactful
 			}
-			on_created = { set_character_as_regent = yes }
+			on_created = { 
+				set_variable = prince_renounced_throne
+				set_character_as_regent = yes
+				set_character_as_royal = yes
+			}
 		}
 		create_character = {
 			first_name = "shivaji_vii_bhonsle_first_name"

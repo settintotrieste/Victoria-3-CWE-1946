@@ -114,4 +114,122 @@ DIPLOMACY = {
 		}		
 	}
 	
+	#Malaya
+	c:MLY = {
+		create_diplomatic_pact = {
+			country = c:TGG
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:KEL
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:KED
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:JOH
+			type = legal_union
+		}
+	}
+	
+	#India
+	c:BIC = {
+		create_diplomatic_pact = {
+			country = c:NEP
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:BHU
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:SIK
+			type = legal_union
+		}
+		
+		#Princely States
+		create_diplomatic_pact = {
+			country = c:RAJ
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:MYS
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:TRA
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:HYD
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:KAS
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:BER
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:GWA
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:PTA
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:ORI
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:BLH
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:KAB
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:BUN
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:NAG
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:PAN
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:SIN
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:JEY
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:KNO
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:CRC
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:MHR
+			type = legal_union
+		}
+		create_diplomatic_pact = {
+			country = c:ASM
+			type = legal_union
+		}
+	}
+	
 }

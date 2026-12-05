@@ -141,6 +141,26 @@ DIPLOMACY = {
 		}
 	}
 	
+	#Malaya
+	c:MLY = {
+		create_diplomatic_pact = {
+			country = c:TGG
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:KEL
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:KED
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:JOH
+			type = currency_union
+		}
+	}
+	
 	#USD zone
 	c:USA = {
 		create_diplomatic_pact = {
@@ -153,6 +173,104 @@ DIPLOMACY = {
 	c:BEL = {
 		create_diplomatic_pact = {
 			country = c:LUX
+			type = currency_union
+		}
+	}
+	
+	#India
+	c:BIC = {
+		create_diplomatic_pact = {
+			country = c:NEP
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:BHU
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:SIK
+			type = currency_union
+		}
+		
+		#Princely States
+		create_diplomatic_pact = {
+			country = c:RAJ
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:MYS
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:TRA
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:HYD
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:KAS
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:BER
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:GWA
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:PTA
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:ORI
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:BLH
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:KAB
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:BUN
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:NAG
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:PAN
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:SIN
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:JEY
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:KNO
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:CRC
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:MHR
+			type = currency_union
+		}
+		create_diplomatic_pact = {
+			country = c:ASM
 			type = currency_union
 		}
 	}
