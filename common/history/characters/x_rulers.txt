@@ -723,6 +723,22 @@ CHARACTERS = {
 			}
 			on_created = { set_character_as_monarch = yes }
 		}
+		create_character = {
+			first_name = "mir_himayat_ali_khan_siddiqi_first_name"
+			last_name = "mir_himayat_ali_khan_siddiqi_last_name"
+			heir = yes historical = yes
+			birth_date = 1907.2.21
+			interest_group = ig_landowners
+			ideology = ideology_autocratic
+			culture = cu:indian
+			religion = rel:sunni
+			traits = {
+				ambitious
+				reserved
+				imposing
+			}
+			on_created = { set_character_as_royal = yes }
+		}
 	}
 	c:BER = {
 		create_character = {
@@ -1011,6 +1027,7 @@ CHARACTERS = {
 				charismatic
 				honorable
 			}
+			on_created = { set_character_as_monarch = yes }
 		}
 	}
 	
