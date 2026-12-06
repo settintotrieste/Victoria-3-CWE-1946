@@ -87,10 +87,6 @@
 			country = c:MGL
 			type = satellite
 		}
-		create_diplomatic_pact = {
-			country = c:NVM
-			type = protectorate
-		}
 		
 		create_diplomatic_pact = {
 			country = c:EAU
