@@ -36,6 +36,7 @@ GLOBAL = {
 	c:BIC ?= {
 		every_subject_or_below = {
 			limit = {
+				NOT = { c:KAS ?= this }
 				is_subject_type = subject_type_special_administrative_region 
 			}
 			effect_starting_politics_absolute_monarchy = yes
