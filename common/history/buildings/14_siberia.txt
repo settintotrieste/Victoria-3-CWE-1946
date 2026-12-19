@@ -21,7 +21,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_0_building_agriculture" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_2_building_agriculture" }
 			}
 			create_building={
 				building="building_logging_camp"
@@ -32,7 +32,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_wood_goods_logging_2" "pm_organisation_0_building_logging" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_wood_goods_logging_2" "pm_organisation_2_building_logging" }
 			}
 			create_building={
 				building="building_gold_mine"
@@ -43,7 +43,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_gold_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_gold_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_coal_mine"
@@ -54,14 +54,15 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_coal_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_coal_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
-					country={
-						country="c:SOV"
-						levels=5
+					company = {
+						type = company_john_hughes
+						country = c:SOV
+						levels = 5
 					}
 				}
 				reserves=1
@@ -76,7 +77,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_lead_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_lead_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_copper_mine"
@@ -85,13 +86,9 @@
 						country="c:SOV"
 						levels=5
 					}
-					country={
-						country="c:HUN"
-						levels=1
-					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_copper_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
+				activate_production_methods={ "pm_copper_goods_mining_2" "pm_very_high_corruption_private" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_uranium_mine"
@@ -113,7 +110,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_diesel_trains" "pm_petrol_cars" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_petrol_cars" "pm_diesel_trains" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -135,7 +132,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_security_services_government_3" "pm_essential_services_government_1" "pm_very_high_corruption_government" "pm_bureaucracy_government_2" }
+				activate_production_methods={ "pm_security_services_government_3" "pm_very_high_corruption_government" "pm_essential_services_government_1" "pm_bureaucracy_government_2" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -146,15 +143,27 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_trade_center_1" "pm_trade_center_trade_quantity_3" }
+				activate_production_methods={ "pm_trade_center_trade_quantity_3" "pm_trade_center_1" }
 			}
 			create_building={
 				building="building_steel_factory"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=6
+						levels=3
 					}
+					company = {
+						type = company_john_hughes
+						country = c:SOV
+						levels = 2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
+			}
+			create_building={
+				building="building_plastics_factory"
+				add_ownership={
 					company = {
 						type = company_john_hughes
 						country = c:SOV
@@ -162,18 +171,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
-			}
-			create_building={
-				building="building_plastics_factory"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_chemicals_factory"
@@ -184,7 +182,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_fertilizer_factory"
@@ -195,7 +193,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_1_building_manufacturing" }
+				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_retail_services_sector"
@@ -239,7 +237,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_communications_network"
@@ -272,7 +270,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_liquor_factory"
@@ -283,7 +281,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -294,7 +292,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_furniture_factory"
@@ -305,7 +303,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_furniture_goods_manufacturing_1" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_furniture_goods_manufacturing_1" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_pharmaceuticals_factory"
@@ -316,7 +314,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_1_building_manufacturing" }
+				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_robots_factory"
@@ -324,15 +322,11 @@
 					company = {
 						type = company_putilov_company
 						country = c:SOV
-						levels = 1
-					}
-					country={
-						country="c:SOV"
-						levels=1
+						levels = 2
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_machinery_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_organisation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_automation_3_building_machinery_manufacturing" }
 			}
 			create_building={
 				building="building_circuit_boards_factory"
@@ -343,23 +337,19 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_engines_factory"
 				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
 					company = {
 						type = company_lada
 						country = c:SOV
-						levels = 1
+						levels = 2
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_corporate_services_industry"
@@ -399,17 +389,6 @@
 	s:STATE_TOMSK={
 		region_state:SOV={
 			create_building={
-				building="building_naval_administration"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_sailor_recruitment" }
-			}
-			create_building={
 				building="building_rye_farm"
 				add_ownership={
 					country={
@@ -418,7 +397,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_grain_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_0_building_agriculture" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_grain_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_2_building_agriculture" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -429,7 +408,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_1_building_agriculture" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_2_building_agriculture" }
 			}
 			create_building={
 				building="building_logging_camp"
@@ -440,34 +419,29 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_wood_goods_logging_2" "pm_organisation_0_building_logging" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_1_building_logging" "pm_wood_goods_logging_3" }
 			}
 			create_building={
 				building="building_coal_mine"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=4
-					}
-					company = {
-						type = company_john_hughes
-						country = c:SOV
-						levels = 1
+						levels=10
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_coal_goods_mining_2" "default_labour_agriculture" "pm_organisation_1_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_coal_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
 			}
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=9
+						levels=5
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_iron_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_iron_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_railway"
@@ -478,7 +452,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_petrol_cars" "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_diesel_trains" "pm_propeller_aircraft" "pm_petrol_cars" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -500,7 +474,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_bureaucracy_government_1" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_3" }
+				activate_production_methods={ "pm_bureaucracy_government_1" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_2" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -511,23 +485,18 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_trade_center_0" "pm_trade_center_trade_quantity_3" }
+				activate_production_methods={ "pm_trade_center_trade_quantity_3" "pm_trade_center_0" }
 			}
 			create_building={
 				building="building_steel_factory"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=4
-					}
-					company = {
-						type = company_john_hughes
-						country = c:SOV
-						levels = 1
+						levels=5
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_plastics_factory"
@@ -538,7 +507,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_1_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_chemicals_factory"
@@ -549,7 +518,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_fertilizer_factory"
@@ -560,7 +529,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_retail_services_sector"
@@ -604,7 +573,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_communications_network"
@@ -637,7 +606,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_liquor_factory"
@@ -648,7 +617,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -659,7 +628,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_furniture_factory"
@@ -670,7 +639,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_automation_2_building_manufacturing" "pm_furniture_goods_manufacturing_1" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_automation_3_building_manufacturing" "pm_very_high_corruption_private" "pm_furniture_goods_manufacturing_1" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_pharmaceuticals_factory"
@@ -693,7 +662,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_machinery_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_automation_2_building_machinery_manufacturing" "pm_very_high_corruption_private" "pm_organisation_1_building_manufacturing" }
 			}
 			create_building={
 				building="building_circuit_boards_factory"
@@ -704,7 +673,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_1_building_manufacturing" }
 			}
 			create_building={
 				building="building_engines_factory"
@@ -726,7 +695,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_corporate_services_goods_services" "pm_very_high_corruption_private" "pm_automation_2_building_services" "pm_organisation_2_building_services" }
+				activate_production_methods={ "pm_corporate_services_goods_services" "pm_very_high_corruption_private" "pm_organisation_2_building_services" "pm_automation_2_building_services" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -754,17 +723,6 @@
 	}
 	s:STATE_TUVA={
 		region_state:SOV={
-			create_building={
-				building="building_naval_administration"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_sailor_recruitment" }
-			}
 			create_building={
 				building="building_rye_farm"
 				add_ownership={
@@ -796,7 +754,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_diesel_trains" "pm_propeller_aircraft" "pm_petrol_cars" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_diesel_trains" "pm_petrol_cars" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -818,7 +776,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_bureaucracy_government_1" "pm_security_services_government_3" "pm_essential_services_government_3" }
+				activate_production_methods={ "pm_bureaucracy_government_1" "pm_very_high_corruption_government" "pm_security_services_government_0" "pm_essential_services_government_1" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -840,7 +798,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_university"
@@ -851,7 +809,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_power_plant"
@@ -873,7 +831,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -884,7 +842,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -943,29 +901,30 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_wood_goods_logging_2" "pm_organisation_2_building_logging" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_2_building_logging" "pm_wood_goods_logging_3" }
 			}
 			create_building={
 				building="building_coal_mine"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=6
+						levels=9
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_coal_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_coal_goods_mining_2" "default_labour_agriculture" "pm_organisation_1_building_mining" }
 			}
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=5
+						levels=3
 					}
-					country={
-						country="c:BUL"
-						levels=1
+					company = {
+						type = company_john_hughes
+						country = c:SOV
+						levels = 2
 					}
 				}
 				reserves=1
@@ -976,28 +935,16 @@
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=18
-					}
-					country={
-						country="c:POL"
-						levels=2
-					}
-					country={
-						country="c:ROM"
-						levels=1
-					}
-					country={
-						country="c:ALB"
-						levels=1
+						levels=7
 					}
 					company = {
 						type = company_gazprom
 						country = c:SOV
-						levels = 6
+						levels = 4
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_oil_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining_oil" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_oil_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining_oil" }
 			}
 			create_building={
 				building="building_railway"
@@ -1008,7 +955,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_petrol_cars" "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_diesel_trains" "pm_petrol_cars" "pm_propeller_aircraft" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -1030,7 +977,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_bureaucracy_government_2" "pm_security_services_government_3" "pm_essential_services_government_1" }
+				activate_production_methods={ "pm_security_services_government_3" "pm_very_high_corruption_government" "pm_bureaucracy_government_2" "pm_essential_services_government_1" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -1052,7 +999,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_plastics_factory"
@@ -1063,7 +1010,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_chemicals_factory"
@@ -1085,7 +1032,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_retail_services_sector"
@@ -1129,7 +1076,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_communications_network"
@@ -1162,7 +1109,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_liquor_factory"
@@ -1195,7 +1142,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_automation_2_building_manufacturing" "pm_furniture_goods_manufacturing_1" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_organisation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_furniture_goods_manufacturing_1" }
 			}
 			create_building={
 				building="building_pharmaceuticals_factory"
@@ -1218,7 +1165,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_automation_2_building_machinery_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_organisation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_machinery_manufacturing" }
 			}
 			create_building={
 				building="building_circuit_boards_factory"
@@ -1240,7 +1187,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_corporate_services_industry"
@@ -1251,7 +1198,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_corporate_services_goods_services" "pm_very_high_corruption_private" "pm_organisation_2_building_services" "pm_automation_2_building_services" }
+				activate_production_methods={ "pm_corporate_services_goods_services" "pm_very_high_corruption_private" "pm_automation_2_building_services" "pm_organisation_2_building_services" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -1269,7 +1216,7 @@
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=3
+						levels=2
 					}
 				}
 				reserves=1
@@ -1299,7 +1246,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_propeller_aircraft" "pm_very_high_corruption_government" "pm_petrol_cars" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_diesel_trains" "pm_propeller_aircraft" "pm_petrol_cars" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -1321,7 +1268,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_bureaucracy_government_1" "pm_security_services_government_3" "pm_very_high_corruption_government" "pm_essential_services_government_1" }
+				activate_production_methods={ "pm_bureaucracy_government_1" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_1" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -1343,7 +1290,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_university"
@@ -1354,7 +1301,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_power_plant"
@@ -1376,7 +1323,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -1431,20 +1378,16 @@
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=3
-					}
-					country={
-						country="c:ALB"
-						levels=1
+						levels=5
 					}
 					company = {
 						type = company_gazprom
 						country = c:SOV
-						levels = 2
+						levels = 1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_oil_goods_mining_2" "default_labour_agriculture" "pm_organisation_1_building_mining_oil" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_0_building_mining_oil" "default_labour_agriculture" "pm_oil_goods_mining_2" }
 			}
 			create_building={
 				building="building_railway"
@@ -1455,7 +1398,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_petrol_cars" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_petrol_cars" "pm_propeller_aircraft" "pm_diesel_trains" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -1477,7 +1420,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_bureaucracy_government_1" "pm_security_services_government_3" "pm_very_high_corruption_government" "pm_essential_services_government_1" }
+				activate_production_methods={ "pm_bureaucracy_government_2" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_1" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -1499,7 +1442,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_university"
@@ -1510,7 +1453,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_power_plant"
@@ -1532,7 +1475,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -1543,7 +1486,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -1591,7 +1534,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_petrol_cars" "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_diesel_trains" "pm_propeller_aircraft" "pm_petrol_cars" }
 			}
 			create_building={
 				building="building_port"
@@ -1624,7 +1567,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_security_services_government_3" "pm_essential_services_government_1" "pm_very_high_corruption_government" "pm_bureaucracy_government_2" }
+				activate_production_methods={ "pm_bureaucracy_government_2" "pm_very_high_corruption_government" "pm_essential_services_government_1" "pm_security_services_government_3" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -1635,7 +1578,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_trade_center_0" "pm_trade_center_trade_quantity_3" }
+				activate_production_methods={ "pm_trade_center_trade_quantity_3" "pm_trade_center_1" }
 			}
 			create_building={
 				building="building_plastics_factory"
@@ -1646,7 +1589,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_0_building_manufacturing" }
 			}
 			create_building={
 				building="building_university"
@@ -1657,7 +1600,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_power_plant"
@@ -1701,7 +1644,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -1734,7 +1677,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_recreational_services_goods_tourism_services_0" "pm_recreational_services_goods_services_0" "pm_recreational_services_goods_intoxicants_0" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_recreational_services_goods_intoxicants_0" "pm_recreational_services_goods_tourism_services_0" "pm_recreational_services_goods_services_0" }
 			}
 			create_building={
 				building="building_media_services_sector"
@@ -1745,7 +1688,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_media_services_goods_services_0" "pm_organisation_2_building_services" "pm_very_high_corruption_private" "pm_automation_2_building_services" }
+				activate_production_methods={ "pm_media_services_goods_services_0" "pm_very_high_corruption_private" "pm_automation_2_building_services" "pm_organisation_2_building_services" }
 			}
 			create_building={
 				building="building_skyscraper"
@@ -1756,18 +1699,30 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_skyscraper_energy_source_0" "pm_real_estate_0" "pm_very_high_corruption_private" "pm_real_estate_goods_infrastructure_0" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_skyscraper_energy_source_0" "pm_real_estate_0" "pm_real_estate_goods_infrastructure_1" }
 			}
 			create_building={
 				building="building_barrack"
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=4
+						levels=2
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_very_high_corruption_military" "pm_training_streamlining" }
+			}
+			create_building={
+				building="building_ammunition_factory"
+				add_ownership={
+					company = {
+						type = company_izhevsk_arms_plant
+						country = c:SOV
+						levels = 1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_ammunition_goods_manufacturing" "pm_organisation_0_building_manufacturing" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" }
 			}
 		}
 	}
@@ -1782,7 +1737,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_meat_goods_agriculture_2" "pm_very_high_corruption_private" "default_labour_agriculture" "pm_organisation_0_building_agriculture" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_0_building_agriculture" }
 			}
 			create_building={
 				building="building_railway"
@@ -1793,7 +1748,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_petrol_cars" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_petrol_cars" "pm_diesel_trains" "pm_propeller_aircraft" }
 			}
 			create_building={
 				building="building_port"
@@ -1815,7 +1770,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_construction_size_1" "pm_very_high_corruption_government" "pm_construction_1" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_construction_size_1" "pm_construction_0" }
 			}
 			create_building={
 				building="building_government_administration"
@@ -1826,7 +1781,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_bureaucracy_government_1" "pm_security_services_government_3" "pm_very_high_corruption_government" "pm_essential_services_government_1" }
+				activate_production_methods={ "pm_bureaucracy_government_1" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_3" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -1848,7 +1803,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_university"
@@ -1859,7 +1814,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_scholastic_education_2" "pm_secular_academia" "pm_technique_1_building_university" }
 			}
 			create_building={
 				building="building_power_plant"
@@ -1871,6 +1826,17 @@
 				}
 				reserves=1
 				activate_production_methods={ "pm_very_high_corruption_government" "pm_coal-fired_plant" }
+			}
+			create_building={
+				building="building_naval_fortification"
+				add_ownership={
+					country={
+						country="c:SOV"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_naval_fortification_basic" }
 			}
 			create_building={
 				building="building_naval_administration"
@@ -1892,7 +1858,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -1903,7 +1869,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -1947,7 +1913,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_skyscraper_energy_source_0" "pm_real_estate_0" "pm_very_high_corruption_private" "pm_real_estate_goods_infrastructure_1" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_skyscraper_energy_source_0" "pm_real_estate_0" "pm_real_estate_goods_infrastructure_1" }
 			}
 			create_building={
 				building="building_barrack"
@@ -1959,17 +1925,6 @@
 				}
 				reserves=1
 				activate_production_methods={ "pm_very_high_corruption_military" "pm_training_streamlining" }
-			}
-			create_building={
-				building="building_naval_fortification"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_naval_fortification_basic" }
 			}
 		}
 	}
@@ -1984,7 +1939,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_2_building_agriculture" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_2_building_agriculture" "default_labour_agriculture" "pm_meat_goods_agriculture_2" }
 			}
 			create_building={
 				building="building_logging_camp"
@@ -1995,7 +1950,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_wood_goods_logging_2" "pm_organisation_2_building_logging" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_2_building_logging" "pm_wood_goods_logging_3" }
 			}
 			create_building={
 				building="building_gold_mine"
@@ -2006,7 +1961,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_gold_goods_mining_2" "default_labour_agriculture" "pm_organisation_1_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_gold_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_coal_mine"
@@ -2035,12 +1990,7 @@
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=3
-					}
-					company = {
-						type = company_gazprom
-						country = c:SOV
-						levels = 2
+						levels=5
 					}
 				}
 				reserves=1
@@ -2056,7 +2006,7 @@
 				}
 				subsidized=yes
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_petrol_cars" "pm_propeller_aircraft" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_diesel_trains" "pm_petrol_cars" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -2078,7 +2028,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_security_services_government_3" "pm_bureaucracy_government_2" "pm_very_high_corruption_government" "pm_essential_services_government_1" }
+				activate_production_methods={ "pm_bureaucracy_government_2" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_1" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -2089,7 +2039,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_trade_center_trade_quantity_3" "pm_trade_center_1" }
+				activate_production_methods={ "pm_trade_center_0" "pm_trade_center_trade_quantity_3" }
 			}
 			create_building={
 				building="building_steel_factory"
@@ -2100,7 +2050,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_plastics_factory"
@@ -2111,7 +2061,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_chemicals_factory"
@@ -2155,7 +2105,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_professional_services_goods_services" "pm_organisation_2_building_services_professionals" "pm_very_high_corruption_private" "pm_automation_2_building_services_professionals" }
+				activate_production_methods={ "pm_professional_services_goods_services" "pm_very_high_corruption_private" "pm_automation_2_building_services_professionals" "pm_organisation_2_building_services_professionals" }
 			}
 			create_building={
 				building="building_financial_services_sector"
@@ -2177,7 +2127,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 			create_building={
 				building="building_communications_network"
@@ -2221,7 +2171,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -2232,7 +2182,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_furniture_factory"
@@ -2243,7 +2193,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_furniture_goods_manufacturing_1" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_organisation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_furniture_goods_manufacturing_1" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_pharmaceuticals_factory"
@@ -2254,7 +2204,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_robots_factory"
@@ -2266,7 +2216,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_automation_2_building_machinery_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_organisation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_automation_3_building_machinery_manufacturing" }
 			}
 			create_building={
 				building="building_circuit_boards_factory"
@@ -2277,7 +2227,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_engines_factory"
@@ -2288,7 +2238,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_corporate_services_industry"
@@ -2328,28 +2278,6 @@
 	s:STATE_TRANS_BAIKAL={
 		region_state:SOV={
 			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_bureaucracy_government_1" "pm_essential_services_government_1" "pm_security_services_government_3" "pm_very_high_corruption_government" }
-			}
-			create_building={
-				building="building_university"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_scholastic_education_2" "pm_technique_2_building_university" "pm_secular_academia" "pm_very_high_corruption_government" }
-			}
-			create_building={
 				building="building_rye_farm"
 				add_ownership={
 					country={
@@ -2369,7 +2297,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_1_building_agriculture" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_meat_goods_agriculture_2" "default_labour_agriculture" "pm_organisation_2_building_agriculture" }
 			}
 			create_building={
 				building="building_logging_camp"
@@ -2424,7 +2352,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_lead_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_lead_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining" }
 			}
 			create_building={
 				building="building_oil_rig"
@@ -2435,7 +2363,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_oil_goods_mining_2" "default_labour_agriculture" "pm_organisation_0_building_mining_oil" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_0_building_mining_oil" "default_labour_agriculture" "pm_oil_goods_mining_2" }
 			}
 			create_building={
 				building="building_railway"
@@ -2468,7 +2396,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_trade_center_trade_quantity_3" "pm_trade_center_1" }
+				activate_production_methods={ "pm_trade_center_0" "pm_trade_center_trade_quantity_3" }
 			}
 			create_building={
 				building="building_steel_factory"
@@ -2479,7 +2407,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_automation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_organisation_1_building_manufacturing" }
+				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_plastics_factory"
@@ -2490,7 +2418,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_plastics_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_chemicals_factory"
@@ -2501,7 +2429,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_1_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_fertilizer_factory"
@@ -2512,7 +2440,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_communications_network"
@@ -2545,7 +2473,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_groceries_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_0_building_manufacturing" }
 			}
 			create_building={
 				building="building_liquor_factory"
@@ -2589,7 +2517,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_1_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_robots_factory"
@@ -2611,7 +2539,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_automation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_circuit_boards_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_1_building_manufacturing" }
 			}
 			create_building={
 				building="building_engines_factory"
@@ -2622,7 +2550,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
+				activate_production_methods={ "pm_engines_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_3_building_manufacturing" "pm_organisation_1_building_manufacturing" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -2636,21 +2564,6 @@
 				activate_production_methods={ "pm_hydroelectric_plant" "pm_no_nuclear_plant" "pm_no_geothermal_plant" "pm_very_high_corruption_government" }
 			}
 			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:SOV"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_military" "pm_training_streamlining" }
-			}
-		}
-	}
-	s:STATE_IRKUTSK={
-		region_state:SOV={
-			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
@@ -2659,8 +2572,23 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_government" "pm_essential_services_government_1" "pm_security_services_government_3" "pm_bureaucracy_government_2" }
+				activate_production_methods={ "pm_bureaucracy_government_1" "pm_essential_services_government_1" "pm_security_services_government_3" "pm_very_high_corruption_government" }
 			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:SOV"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education_2" "pm_technique_2_building_university" "pm_secular_academia" "pm_very_high_corruption_government" }
+			}
+		}
+	}
+	s:STATE_IRKUTSK={
+		region_state:SOV={
 			create_building={
 				building="building_rye_farm"
 				add_ownership={
@@ -2699,7 +2627,7 @@
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=5
+						levels=6
 					}
 				}
 				reserves=1
@@ -2710,12 +2638,7 @@
 				add_ownership={
 					country={
 						country="c:SOV"
-						levels=4
-					}
-					company = {
-						type = company_john_hughes
-						country = c:SOV
-						levels = 1
+						levels=5
 					}
 				}
 				reserves=1
@@ -2730,7 +2653,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_oil_goods_mining_2" "default_labour_agriculture" "pm_organisation_2_building_mining_oil" }
+				activate_production_methods={ "pm_very_high_corruption_private" "pm_organisation_2_building_mining_oil" "default_labour_agriculture" "pm_oil_goods_mining_2" }
 			}
 			create_building={
 				building="building_railway"
@@ -2741,7 +2664,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_petrol_cars" "pm_propeller_aircraft" "pm_very_high_corruption_government" "pm_diesel_trains" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_propeller_aircraft" "pm_petrol_cars" "pm_diesel_trains" }
 			}
 			create_building={
 				building="building_construction_sector"
@@ -2753,6 +2676,17 @@
 				}
 				reserves=1
 				activate_production_methods={ "pm_very_high_corruption_government" "pm_construction_1" "pm_construction_size_1" }
+			}
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:SOV"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bureaucracy_government_2" "pm_very_high_corruption_government" "pm_security_services_government_3" "pm_essential_services_government_1" }
 			}
 			create_building={
 				building="building_trade_center"
@@ -2774,7 +2708,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_steel_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_1_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_plastics_factory"
@@ -2796,7 +2730,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_chemicals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_0_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_fertilizer_factory"
@@ -2807,7 +2741,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_fertilizer_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_0_building_manufacturing" }
 			}
 			create_building={
 				building="building_retail_services_sector"
@@ -2884,7 +2818,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_liquor_goods_manufacturing" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_clothes_factory"
@@ -2895,7 +2829,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_clothes_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_furniture_factory"
@@ -2906,7 +2840,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_very_high_corruption_private" "pm_furniture_goods_manufacturing_1" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_furniture_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
 			}
 			create_building={
 				building="building_pharmaceuticals_factory"
@@ -2917,19 +2851,18 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_automation_2_building_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_pharmaceuticals_goods_manufacturing_0" "pm_very_high_corruption_private" "pm_organisation_2_building_manufacturing" "pm_automation_3_building_manufacturing" }
 			}
 			create_building={
 				building="building_industrial_robots_factory"
 				add_ownership={
-					company = {
-						type = company_putilov_company
-						country = c:SOV
-						levels = 1
+					country={
+						country="c:SOV"
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_very_high_corruption_private" "pm_automation_2_building_machinery_manufacturing" "pm_organisation_2_building_manufacturing" }
+				activate_production_methods={ "pm_industrial_robots_goods_manufacturing" "pm_organisation_2_building_manufacturing" "pm_very_high_corruption_private" "pm_automation_3_building_machinery_manufacturing" }
 			}
 			create_building={
 				building="building_circuit_boards_factory"
@@ -2962,7 +2895,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_corporate_services_goods_services" "pm_very_high_corruption_private" "pm_automation_2_building_services" "pm_organisation_2_building_services" }
+				activate_production_methods={ "pm_corporate_services_goods_services" "pm_very_high_corruption_private" "pm_organisation_2_building_services" "pm_automation_2_building_services" }
 			}
 			create_building={
 				building="building_hydroelectric_power_plant"
@@ -2995,7 +2928,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_technique_2_building_university" "pm_very_high_corruption_government" "pm_secular_academia" "pm_scholastic_education_2" }
+				activate_production_methods={ "pm_very_high_corruption_government" "pm_technique_2_building_university" "pm_secular_academia" "pm_scholastic_education_2" }
 			}
 		}
 	}
