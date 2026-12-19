@@ -1,0 +1,200 @@
+BUILDINGS = {
+	
+	if = {
+		limit = { has_game_rule = cwe_developer_mode_enabled }
+		
+		c:PRC = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+				#effect_starting_buildings_1 = yes
+				effect_starting_extra_military = yes
+			}
+			s:STATE_BEIJING = {
+				region_state:PRC = {
+					create_building = {
+						building = "building_forbidden_city"
+						level = 1
+						reserves = 1
+					}
+				}
+			}
+		}
+		c:MCK = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+				#effect_starting_buildings_1 = yes
+			}
+		}
+		
+		c:NVM = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+				effect_starting_extra_military = yes
+			}
+		}
+		
+		c:JOH = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+			}
+		}
+		
+		c:TGG = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+			}
+		}
+		
+		c:KEL = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+			}
+		}
+		
+		c:KED = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+			}
+		}
+		
+		c:SWK = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+			}
+		}
+		
+		c:IDO = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+				effect_starting_extra_military = yes
+			}
+		}
+		
+		c:EID = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		
+		c:ROC = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+				effect_starting_extra_military = yes
+			}
+		}
+		
+		c:ETS = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		
+		c:XIN = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		c:XIB = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		c:SIH = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		c:SHN = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		
+		c:TAI = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+		}
+		
+		c:BIC = {
+			every_scope_state = { 
+				limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_PRC_HND_1 = yes
+			}
+			every_subject_or_below = {
+				limit = { is_subject_type = subject_type_special_administrative_region }
+				effect_starting_technology_tier_1_tech = yes
+				every_scope_state = { 
+					limit = { state_has_sufficient_population = yes }
+					effect_starting_buildings_PRC_HND_1 = yes
+				}
+			}
+			s:STATE_RAJPUTANA = {
+				region_state:RAJ = {
+					create_building = {
+						building = "building_taj_mahal"
+						level = 1
+						reserves = 1
+					}
+				}
+			}
+			s:STATE_BOMBAY = {
+				region_state:MHR = {
+					create_building = {
+						building = "building_victoria_terminus"
+						level = 1
+						reserves = 1
+					}
+				}
+			}
+			
+			s:STATE_BOMBAY = {
+				region_state:MHR = {
+					create_building = {
+						building = "building_rice_farm"
+						reserves = 1
+						add_ownership = {
+							company = {
+								type = company_ralli_brothers
+								country = c:BIC
+								levels = 5
+							}
+						}
+					}
+				}
+			}
+			s:STATE_ASSAM = {
+				region_state:ASM = {
+					create_building = {
+						building = "building_tea_plantation"
+						reserves = 1
+						add_ownership = {
+							company = {
+								type = company_assam_company
+								country = c:BIC
+								levels = 5
+							}
+						}
+					}
+				}
+			}
+			s:STATE_WEST_BENGAL = {
+				region_state:BIC = {
+					create_building = {
+						building = "building_coal_mine"
+						reserves = 1
+						add_ownership = {
+							company = {
+								type = company_bengal_coal_company
+								country = c:BIC
+								levels = 5
+							}
+						}
+					}
+				}
+			}
+		}
+		
+	}
+	
+}

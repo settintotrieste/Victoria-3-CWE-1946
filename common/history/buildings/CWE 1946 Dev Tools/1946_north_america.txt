@@ -1,0 +1,14 @@
+﻿BUILDINGS = {
+	
+	if = {
+		limit = { has_game_rule = cwe_developer_mode_enabled }
+	
+		c:NFL = {
+			every_scope_state = { limit = { state_has_sufficient_population = yes }
+				effect_starting_buildings_1 = yes
+			}
+		}
+		
+	}
+	
+}
