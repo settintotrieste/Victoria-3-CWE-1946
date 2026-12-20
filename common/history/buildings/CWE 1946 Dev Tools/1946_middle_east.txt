@@ -12,13 +12,13 @@ BUILDINGS = {
 		
 		c:AZB = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		
 		c:KUR = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		

@@ -28,38 +28,38 @@ BUILDINGS = {
 		
 		c:NVM = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 				effect_starting_extra_military = yes
 			}
 		}
 		
 		c:JOH = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		
 		c:TGG = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		
 		c:KEL = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		
 		c:KED = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		
 		c:SWK = {
 			every_scope_state = { limit = { state_has_sufficient_population = yes }
-				effect_starting_buildings_1 = yes
+				effect_starting_buildings_large_agricultural = yes
 			}
 		}
 		
