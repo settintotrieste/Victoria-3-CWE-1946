@@ -16,4 +16,12 @@
 		}		
 	}
 	
+	#SOV
+	c:SOV = {
+		create_diplomatic_pact = {
+			country = c:YUG
+			type = grant_own_market
+		}		
+	}
+	
 }
